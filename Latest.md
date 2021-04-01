@@ -1,25 +1,25 @@
 # Latest Autobuilds
 
-[win32-gpl-4.3](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-03-31-12-50/ffmpeg-n4.3.2-162-g4bbcaf7559-win32-gpl-4.3.zip)
+[win32-gpl-4.3](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-04-01-12-50/ffmpeg-n4.3.2-162-g4bbcaf7559-win32-gpl-4.3.zip)
 
-[win32-gpl-shared-4.3](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-03-31-12-50/ffmpeg-n4.3.2-162-g4bbcaf7559-win32-gpl-shared-4.3.zip)
+[win32-gpl-shared-4.3](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-04-01-12-50/ffmpeg-n4.3.2-162-g4bbcaf7559-win32-gpl-shared-4.3.zip)
 
-[win32-gpl-shared-vulkan](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-03-31-12-50/ffmpeg-N-101776-gd4575982f4-win32-gpl-shared-vulkan.zip)
+[win32-gpl-shared-vulkan](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-04-01-12-50/ffmpeg-N-101799-g0c7d02844c-win32-gpl-shared-vulkan.zip)
 
-[win32-gpl-shared](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-03-31-12-50/ffmpeg-N-101776-gd4575982f4-win32-gpl-shared.zip)
+[win32-gpl-shared](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-04-01-12-50/ffmpeg-N-101799-g0c7d02844c-win32-gpl-shared.zip)
 
-[win32-gpl-vulkan](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-03-31-12-50/ffmpeg-N-101776-gd4575982f4-win32-gpl-vulkan.zip)
+[win32-gpl-vulkan](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-04-01-12-50/ffmpeg-N-101799-g0c7d02844c-win32-gpl-vulkan.zip)
 
-[win32-gpl](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-03-31-12-50/ffmpeg-N-101776-gd4575982f4-win32-gpl.zip)
+[win32-gpl](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-04-01-12-50/ffmpeg-N-101799-g0c7d02844c-win32-gpl.zip)
 
-[win32-lgpl-4.3](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-03-31-12-50/ffmpeg-n4.3.2-162-g4bbcaf7559-win32-lgpl-4.3.zip)
+[win32-lgpl-4.3](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-04-01-12-50/ffmpeg-n4.3.2-162-g4bbcaf7559-win32-lgpl-4.3.zip)
 
-[win32-lgpl-shared-4.3](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-03-31-12-50/ffmpeg-n4.3.2-162-g4bbcaf7559-win32-lgpl-shared-4.3.zip)
+[win32-lgpl-shared-4.3](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-04-01-12-50/ffmpeg-n4.3.2-162-g4bbcaf7559-win32-lgpl-shared-4.3.zip)
 
-[win32-lgpl-shared-vulkan](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-03-31-12-50/ffmpeg-N-101776-gd4575982f4-win32-lgpl-shared-vulkan.zip)
+[win32-lgpl-shared-vulkan](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-04-01-12-50/ffmpeg-N-101799-g0c7d02844c-win32-lgpl-shared-vulkan.zip)
 
-[win32-lgpl-shared](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-03-31-12-50/ffmpeg-N-101776-gd4575982f4-win32-lgpl-shared.zip)
+[win32-lgpl-shared](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-04-01-12-50/ffmpeg-N-101799-g0c7d02844c-win32-lgpl-shared.zip)
 
-[win32-lgpl-vulkan](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-03-31-12-50/ffmpeg-N-101776-gd4575982f4-win32-lgpl-vulkan.zip)
+[win32-lgpl-vulkan](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-04-01-12-50/ffmpeg-N-101799-g0c7d02844c-win32-lgpl-vulkan.zip)
 
-[win32-lgpl](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-03-31-12-50/ffmpeg-N-101776-gd4575982f4-win32-lgpl.zip)
+[win32-lgpl](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-04-01-12-50/ffmpeg-N-101799-g0c7d02844c-win32-lgpl.zip)
