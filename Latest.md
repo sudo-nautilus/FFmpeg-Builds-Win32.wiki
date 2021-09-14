@@ -1,17 +1,17 @@
 # Latest Autobuilds
 
-[win32-gpl-4.4](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-09-13-12-30/ffmpeg-n4.4-151-g5e61fce832-win32-gpl-4.4.zip)
+[win32-gpl-4.4](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-09-14-12-30/ffmpeg-n4.4-151-g5e61fce832-win32-gpl-4.4.zip)
 
-[win32-gpl-shared-4.4](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-09-13-12-30/ffmpeg-n4.4-151-g5e61fce832-win32-gpl-shared-4.4.zip)
+[win32-gpl-shared-4.4](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-09-14-12-30/ffmpeg-n4.4-151-g5e61fce832-win32-gpl-shared-4.4.zip)
 
-[win32-gpl-shared](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-09-13-12-30/ffmpeg-N-103611-gdb2514a5dc-win32-gpl-shared.zip)
+[win32-gpl-shared](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-09-14-12-30/ffmpeg-N-103616-g989febfbd0-win32-gpl-shared.zip)
 
-[win32-gpl](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-09-13-12-30/ffmpeg-N-103611-gdb2514a5dc-win32-gpl.zip)
+[win32-gpl](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-09-14-12-30/ffmpeg-N-103616-g989febfbd0-win32-gpl.zip)
 
-[win32-lgpl-4.4](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-09-13-12-30/ffmpeg-n4.4-151-g5e61fce832-win32-lgpl-4.4.zip)
+[win32-lgpl-4.4](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-09-14-12-30/ffmpeg-n4.4-151-g5e61fce832-win32-lgpl-4.4.zip)
 
-[win32-lgpl-shared-4.4](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-09-13-12-30/ffmpeg-n4.4-151-g5e61fce832-win32-lgpl-shared-4.4.zip)
+[win32-lgpl-shared-4.4](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-09-14-12-30/ffmpeg-n4.4-151-g5e61fce832-win32-lgpl-shared-4.4.zip)
 
-[win32-lgpl-shared](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-09-13-12-30/ffmpeg-N-103611-gdb2514a5dc-win32-lgpl-shared.zip)
+[win32-lgpl-shared](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-09-14-12-30/ffmpeg-N-103616-g989febfbd0-win32-lgpl-shared.zip)
 
-[win32-lgpl](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-09-13-12-30/ffmpeg-N-103611-gdb2514a5dc-win32-lgpl.zip)
+[win32-lgpl](https://github.com/sudo-nautilus/FFmpeg-Builds-Win32/releases/download/autobuild-2021-09-14-12-30/ffmpeg-N-103616-g989febfbd0-win32-lgpl.zip)
